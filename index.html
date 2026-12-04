@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Galerie de Photos Interactive Accessible</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initializeGallery()">
+
+    <main>
+        <h1>Galerie de Photos Interactive</h1>
+        
+        <!-- Zone d'affichage principal -->
+        <div id="image" >
+            Survolez ou sélectionnez une image ci-dessous avec la touche Tab pour l'afficher ici.
+        </div>
+
+        <!-- Conteneur des 6 miniatures -->
+        <div class="gallery-container">
+            <img class="preview" 
+                 src="1.jpg" 
+                 alt="fleurs rose et rouge" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="2.jpg" 
+                 alt="fleures rouge et violler" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="3.jpg" 
+                 alt="fleures jaune" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="4.jpg" 
+                 alt="fleures blanche" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="5.jpg" 
+                 alt="fleures" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+
+            <img class="preview" 
+                 src="6.jpg" 
+                 alt="jardin des fleures" 
+                 onmouseover="upDate(this)" 
+                 onmouseleave="unDo()" 
+                 onfocus="upDate(this)" 
+                 onblur="unDo()">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
